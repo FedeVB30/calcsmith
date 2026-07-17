@@ -1,0 +1,14 @@
+{
+  "name": "calcsmith",
+  "version": "1.0.0",
+  "description": "Zero-dependency static site generator for calculator websites that rank. Config in, SEO-ready calculator site out.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node build.js && node dev.js",
+    "test": "node test.mjs"
+  },
+  "keywords": ["static-site-generator", "calculators", "seo", "niche-sites", "zero-dependencies"],
+  "author": "FedeVB30",
+  "license": "MIT"
+}

@@ -1,0 +1,79 @@
+/* CalcSmith default theme. Accent colors are injected from site.config.mjs. */
+:root {
+  --bg: #ffffff; --fg: #1e293b; --muted: #64748b; --line: #e2e8f0;
+  --card: #f8fafc; --good-bg: #f0f9ff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f172a; --fg: #e2e8f0; --muted: #94a3b8; --line: #1e293b;
+    --card: #16203b; --good-bg: #10202b;
+  }
+  :root { --accent: var(--accent-dark); }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--fg);
+  font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+main { max-width: 760px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+a { color: var(--accent); }
+
+.site-header { border-bottom: 1px solid var(--line); }
+.site-header nav {
+  max-width: 760px; margin: 0 auto; padding: 0.8rem 1rem;
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+}
+.brand { font-weight: 700; font-size: 1.15rem; text-decoration: none; color: var(--fg); }
+.navlinks { display: flex; gap: 1rem; flex-wrap: wrap; }
+.navlinks a { text-decoration: none; color: var(--muted); font-size: 0.95rem; }
+.navlinks a:hover { color: var(--accent); }
+
+.hero { text-align: center; padding: 2rem 0 1rem; }
+.hero h1 { margin: 0 0 0.4rem; font-size: 2rem; }
+.hero p { color: var(--muted); margin: 0; }
+.blurb { color: var(--muted); margin-top: -0.4rem; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 0.8rem; margin: 1rem 0 2rem; }
+.card {
+  display: block; padding: 0.9rem 1rem; border: 1px solid var(--line); border-radius: 10px;
+  background: var(--card); text-decoration: none; color: var(--fg);
+}
+.card:hover { border-color: var(--accent); }
+.card h3 { margin: 0 0 0.3rem; font-size: 1rem; color: var(--accent); }
+.card p { margin: 0; font-size: 0.85rem; color: var(--muted); }
+
+.calc h1 { font-size: 1.7rem; margin-bottom: 0.3rem; }
+.intro { color: var(--muted); margin-top: 0; }
+
+.calc-form {
+  border: 1px solid var(--line); border-radius: 12px; background: var(--card);
+  padding: 1.2rem; margin: 1.2rem 0; display: grid; gap: 0.9rem;
+}
+.field label { display: block; font-weight: 600; font-size: 0.92rem; margin-bottom: 0.25rem; }
+.inwrap { position: relative; }
+.field input, .field select {
+  width: 100%; padding: 0.55rem 0.7rem; font-size: 1rem; color: var(--fg);
+  background: var(--bg); border: 1px solid var(--line); border-radius: 8px;
+}
+.field input:focus, .field select:focus { outline: 2px solid var(--accent); border-color: transparent; }
+.unit {
+  position: absolute; right: 0.7rem; top: 50%; transform: translateY(-50%);
+  color: var(--muted); font-size: 0.85rem; pointer-events: none;
+}
+.help { display: block; color: var(--muted); font-size: 0.8rem; margin-top: 0.2rem; }
+
+.results { display: grid; gap: 0.5rem; }
+.results.on { border-top: 1px dashed var(--line); padding-top: 0.9rem; }
+.results .row { display: flex; align-items: baseline; gap: 0.6rem; flex-wrap: wrap; }
+.rlabel { color: var(--muted); font-size: 0.9rem; min-width: 10rem; }
+.rvalue { font-weight: 700; font-variant-numeric: tabular-nums; }
+.row.main .rvalue { font-size: 1.5rem; color: var(--accent); }
+.rhint { color: var(--muted); font-size: 0.8rem; flex-basis: 100%; }
+
+.how, .faqs, .related { margin-top: 2rem; }
+.how h2, .faqs h2, .related h2 { font-size: 1.2rem; }
+.faqs h3 { font-size: 1rem; margin-bottom: 0.2rem; }
+.faqs p { margin-top: 0; color: var(--muted); }
+
+.site-footer { border-top: 1px solid var(--line); margin-top: 2rem; }
+.site-footer p { max-width: 760px; margin: 0.6rem auto; padding: 0 1rem; color: var(--muted); font-size: 0.85rem; }
