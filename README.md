@@ -89,7 +89,7 @@ adds what takes weeks to research and write:
 - **SEO playbook** for calculator sites: keyword research, interlinking, IndexNow script
 - **AdSense integration guide** + launch checklist
 
-→ **[Get CalcSmith Pro on Gumroad](https://fedevacarezza.gumroad.com/l/calcsmith-pro)**
+→ **[Get CalcSmith Pro on Gumroad](https://fedevb30.gumroad.com/l/calcsmith-pro)**
 
 ## License
 
